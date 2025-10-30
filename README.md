@@ -90,6 +90,12 @@ Update a specific package:
 uv lock --upgrade-package requests
 ```
 
+Resolve and lock dependencies listed in an input file, producing a fully pinned output file (e.g. requirements.txt):
+```bash
+uv pip compile requirements.in -o requirements.txt --python-version 3.12 --upgrade
+```
+
+
 ### Remove Dependencies
 
 Remove a package:
